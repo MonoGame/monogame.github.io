@@ -75,11 +75,11 @@ Full details are included with each template.
 
 ## Feedback
 
-We have set up a [Discussions](https://github.com/MonoGame/MonoGame.EmptyGame.CSharp/discussions) area on the repository for providing feedback with a few pre-existing polls.
+We have set up a [Discussions](https://github.com/MonoGame/MonoGame.EmptyGame.CSharp.Discussion/discussions) area on the repository for providing feedback with a few pre-existing polls.
 
-- [Which folder structure to use?](https://github.com/MonoGame/MonoGame.EmptyGame.CSharp/discussions/1) - for helping with the folder structure of choice.
-- [CSPROJ names, with the Game name or not?](https://github.com/MonoGame/MonoGame.EmptyGame.CSharp/discussions/2) - for helping with how to "Name" individual platform projects.
-- [Issues with testing the templates?](https://github.com/MonoGame/MonoGame.EmptyGame.CSharp/discussions/3) - for any issues while testing.
+- [Which folder structure to use?](https://github.com/MonoGame/MonoGame.EmptyGame.CSharp.Discussion/discussions/1) - for helping with the folder structure of choice.
+- [CSPROJ names, with the Game name or not?](https://github.com/MonoGame/MonoGame.EmptyGame.CSharp.Discussion/discussions/2) - for helping with how to "Name" individual platform projects.
+- [Issues with testing the templates?](https://github.com/MonoGame/MonoGame.EmptyGame.CSharp.Discussion/discussions/3) - for any issues while testing.
 
 ::: note Join existing discussions first
  Make sure to check existing responses before creating new topics.
